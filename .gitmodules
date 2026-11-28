@@ -5,3 +5,6 @@
 [submodule "MLFDR"]
 	path = MLFDR
 	url = https://github.com/asmita112358/mlfdr
+[submodule "spatbiome"]
+	path = spatbiome
+	url = https://github.com/asmita112358/spatbiome
